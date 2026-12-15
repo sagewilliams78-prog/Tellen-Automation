@@ -415,7 +415,7 @@
 }
 
 @media (max-width: 760px) {
-  .tc-stage-wrap.tc-static .tc-static-services { grid-template-columns: 1fr; }
+  .tc-static-services { grid-template-columns: 1fr; }
 }
 
 /* ---------- Service dialog ---------- */

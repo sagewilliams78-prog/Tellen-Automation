@@ -709,3 +709,62 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .status-dot, .hero-grid, .hero-scan:before, .hero-orb, .hero-content:after { animation: none; }
   .reveal, .reveal-item { opacity: 1; transform: none; transition: none; }
 }
+
+/* =========================================================
+   Dec 2026 rework — problem, demo, merged estimator, proof
+   placeholder, FAQ. Uses the existing tokens only.
+   ========================================================= */
+.problem { background: linear-gradient(180deg, #030914, #061626); }
+.problem-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.problem-grid article { border: 1px solid var(--line); border-left: 3px solid var(--blue); background: var(--card); border-radius: 14px; padding: 24px 22px; }
+.problem-grid h3 { font-size: 19px; margin: 0 0 10px; }
+.problem-grid p { font-size: 14px; margin: 0; }
+
+.demo { background: radial-gradient(circle at 90% 30%, #0c345a, #050b14 62%); }
+.demo-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.demo-layout .btn { margin-top: 12px; }
+.demo-transcript { margin: 0; padding: 24px; background: #08192c; border: 1px solid #28608c; border-radius: 18px; box-shadow: 0 20px 50px #0006; display: flex; flex-direction: column; gap: 10px; }
+.demo-transcript figcaption { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #55c6ff; margin-bottom: 4px; }
+.demo-transcript .msg { margin: 0; padding: 11px 14px; border-radius: 14px; font-size: 15px; max-width: 85%; line-height: 1.45; }
+.demo-transcript .them { align-self: flex-end; background: #13314f; color: var(--white); border-bottom-right-radius: 4px; }
+.demo-transcript .tellen { align-self: flex-start; background: var(--blue); color: #fff; border-bottom-left-radius: 4px; }
+
+.estimate-merged { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--line); }
+.est-title { font-size: clamp(24px, 2.6vw, 32px); margin: 10px 0 12px; }
+
+.proof { background: #061626; }
+.placeholder-box { margin-top: 20px; border: 2px dashed #ffb020; background: #2a1d05; color: #ffe2a8; border-radius: 14px; padding: 22px; }
+.placeholder-box strong { font-family: var(--font-mono); letter-spacing: .08em; }
+.section .placeholder-box p { color: #ffe2a8; margin: 8px 0 0; }
+
+.faq { background: linear-gradient(180deg, #050b14, #07182a); }
+.faq-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; align-items: start; }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary { cursor: pointer; list-style: none; padding: 20px 36px 20px 0; font-family: var(--font-display); font-weight: 700; font-size: 18px; position: relative; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-size: 26px; color: var(--cyan); }
+.faq-list details[open] summary::after { content: "–"; }
+.faq-list summary:focus-visible { outline: 3px solid #7dd3ff; outline-offset: 3px; }
+.faq-list details p { margin: 0 0 20px; font-size: 15px; }
+.contact a[href^="tel"] { color: var(--cyan); text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .problem-grid, .demo-layout, .faq-layout { grid-template-columns: 1fr; }
+  .demo-layout, .faq-layout { gap: 28px; }
+}
+
+/* Mobile grid fixes: pricing, steps and industries were never collapsing
+   on narrow screens (pricing showed 3 x 106px columns on a phone). */
+@media (max-width: 900px) {
+  .price-grid { grid-template-columns: 1fr; max-width: 560px; margin-inline: auto; gap: 22px; }
+  .step-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .step-grid, .industry-grid { grid-template-columns: 1fr; }
+  .industry-grid article { min-height: 0; }
+  .step h3 { font-size: 16px; }
+  .step p { font-size: 14px; }
+}
+@media (max-width: 760px) {
+  .about-grid, .disclosure-grid, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+}

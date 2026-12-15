@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <meta name="theme-color" content="#050b14" />
-<title>Tellen Automation | Work Smarter. Not Harder.</title>
+<title>Tellen Automation | AI Receptionist for HVAC, Plumbing &amp; Property Management</title>
 <meta name="description" content="Tellen Automation builds AI receptionists, scheduling, lead qualification, follow-up and custom workflow automation for service businesses. Veteran-founded." />
 <link rel="canonical" href="https://tellen-automation.onrender.com/" />
 
@@ -45,7 +45,7 @@
 }
 </script>
 </head>
-<body>
+<body id="top">
 
 <a href="#main-content" class="tc-skip">Skip to main content</a>
 
@@ -72,12 +72,12 @@
     <div class="tc-content">
       <div class="tc-content-inner">
         <div class="tc-hero-copy">
-          <div class="tc-eyebrow-row"><span class="tc-dot" aria-hidden="true"></span><span class="tc-eyebrow">AI receptionists · scheduling · follow-up</span></div>
-          <h1>Your business.<br />Always on.</h1>
-          <p>AI receptionists, scheduling and follow-up. One connected experience.</p>
+          <div class="tc-eyebrow-row"><span class="tc-dot" aria-hidden="true"></span><span class="tc-eyebrow">For SoCal HVAC, plumbing &amp; property managers</span></div>
+          <h1>Never miss another<br />service call.</h1>
+          <p>Tellen answers your calls and chats 24/7, books the job on your calendar, and follows up so leads don't go cold — while your crew stays on the job.</p>
           <div class="tc-hero-actions">
-            <button type="button" class="tc-btn tc-btn-primary" data-tc-nav="systems">Explore Tellen</button>
-            <button type="button" class="tc-btn tc-btn-ghost" id="tcTryReceptionist">Try the receptionist</button>
+            <button type="button" class="tc-btn tc-btn-primary" id="tcTryReceptionist">Try the receptionist</button>
+            <button type="button" class="tc-btn tc-btn-ghost" data-tc-nav="systems">See how it works</button>
           </div>
         </div>
       </div>
@@ -113,7 +113,7 @@
     </div>
   </div>
 
-  <p class="tc-static-note">Receptionist, scheduling and follow-up — one connected system. Select any of the three below.</p>
+  <p class="tc-static-note" id="services">Receptionist, scheduling and follow-up — one connected system. Select any of the three below.</p>
   <div class="tc-static-services">
     <button type="button" class="tc-service-tile" data-service="receptionist">
       <span class="tc-eyebrow">01</span>
@@ -149,12 +149,62 @@
 
 <main id="main-content" tabindex="-1">
 
+<section class="section problem" id="problem">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">The problem</div>
+      <h2>The phone rings while your crew is on a job.</h2>
+      <p>On a roof, under a sink, after hours — the call goes to voicemail, and the customer calls the next company on the list. Tellen picks up so the job doesn't walk.</p>
+    </div>
+    <div class="problem-grid">
+      <article class="reveal-item"><h3>After-hours calls</h3><p>Nights and weekends are when emergencies happen. Tellen answers, gets the details, and routes urgent issues to a person.</p></article>
+      <article class="reveal-item"><h3>Slow callbacks</h3><p>By the time someone calls back, the customer has often booked elsewhere. Tellen books the appointment on the first contact.</p></article>
+      <article class="reveal-item"><h3>Leads that go quiet</h3><p>Quotes and inquiries that never get a follow-up. Tellen follows up on a schedule your team sets.</p></article>
+    </div>
+    <!-- PLACEHOLDER: add a real, sourced stat here (e.g. your own missed-call numbers) — do not use made-up figures. -->
+  </div>
+</section>
+
+<section class="section industry" id="industries">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Built for real operations</div>
+      <h2>Built for the trades that can't miss a call.</h2>
+      <p>Each setup is configured around how your business takes calls, books work and escalates emergencies — then tested with your team before it goes live.</p>
+    </div>
+    <div class="industry-grid">
+      <article class="reveal-item"><span>01 / HOME SERVICES</span><h3>HVAC &amp; Plumbing</h3><p>Capture after-hours inquiries, qualify service requests, and route urgent issues to a human.</p></article>
+      <article class="reveal-item"><span>02 / PROPERTY</span><h3>Property Management</h3><p>Organize tenant requests, coordinate maintenance updates, and keep a clear escalation path.</p></article>
+      <article class="reveal-item"><span>03 / PROFESSIONAL</span><h3>Service Businesses</h3><p>Answer common questions, book consultations, and follow up on prospective customers.</p></article>
+      <article class="reveal-item"><span>04 / LOCAL BUSINESS</span><h3>Multi-location Teams</h3><p>Standardize intake and scheduling while preserving location-specific rules.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section demo" id="demo">
+  <div class="wrap demo-layout reveal">
+    <div>
+      <div class="eyebrow">Live demo</div>
+      <h2>Talk to the receptionist right now.</h2>
+      <p>This is the same assistant your customers would chat with. Ask about pricing, try to book a visit, or tell it your water heater is leaking.</p>
+      <button type="button" class="btn" id="trylive-chat-btn">Start the live demo →</button>
+      <p class="fineprint">You're chatting with an AI, not a person. It can make mistakes.</p>
+    </div>
+    <figure class="demo-transcript" aria-label="Example conversation">
+      <figcaption>Example conversation</figcaption>
+      <p class="msg them">Hi, my AC stopped blowing cold air. Can someone come out tomorrow?</p>
+      <p class="msg tellen">Sorry to hear that. I can get you on the schedule. What's the service address and the best number to reach you?</p>
+      <p class="msg them">123 Main St, Chino. 909-555-0100.</p>
+      <p class="msg tellen">Thanks. I have tomorrow at 9:00 AM or 1:30 PM open. Which works better?</p>
+    </figure>
+  </div>
+</section>
 
 <section class="section steps" id="how">
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">How it works</div>
-      <h2>From Setup to Results</h2>
+      <h2>Live in four steps — with you in the loop.</h2>
       <p>A clear process, with your team involved at every stage.</p>
     </div>
     <div class="step-grid">
@@ -170,7 +220,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Straightforward packages</div>
-      <h2>Powerful Automation. Clear Pricing.</h2>
+      <h2>Clear pricing. No surprises.</h2>
       <p>Choose a starting package, then tailor it to your business. All figures below are proposed launch rates in USD, subject to a written agreement.</p>
     </div>
     <div class="price-grid">
@@ -223,6 +273,41 @@
       </article>
     </div>
     <p class="fineprint">Prices are suggested starting rates, not binding offers. Telephony minutes, AI tokens, SMS, third-party software, taxes and overages are not included unless stated in a signed proposal. No guaranteed cost savings, uptime, or revenue outcomes. Optional add-ons: SMS follow-up module (+$99/mo), advanced reporting (+$149/mo).</p>
+    <div class="estimate-layout estimate-merged reveal" id="estimate">
+    <div>
+      <div class="eyebrow">Explore your investment</div>
+      <h3 class="est-title">Build your starting estimate</h3>
+      <p>Adjust the package and optional add-ons. This is a planning estimate—not a checkout, contract, or final quote.</p>
+      <div class="est-note">Actual costs depend on call volume, integrations, implementation complexity, and third-party usage.</div>
+    </div>
+    <div class="est-panel">
+      <label for="estPlan">Monthly package</label>
+      <select id="estPlan">
+        <option value="497">Starter — $497/mo</option>
+        <option value="997">Growth — $997/mo</option>
+      </select>
+      <label class="est-check"><input type="checkbox" id="estSms" /> SMS follow-up module (+$99/mo)</label>
+      <label class="est-check"><input type="checkbox" id="estReports" /> Advanced reporting (+$149/mo)</label>
+      <div class="est-result">
+        <div><span>Estimated monthly</span><strong id="estMonthly">$497</strong></div>
+        <div><span>Estimated one-time setup</span><strong id="estSetup">$750</strong></div>
+        <div><span>Estimated first month + setup</span><strong id="estFirst">$1,247</strong></div>
+      </div>
+      <a class="btn" href="#contact" id="estCta">Discuss This Package →</a>
+      <p class="fineprint">Usage fees, taxes, and any custom integration costs are additional.</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section class="section proof" id="results">
+  <div class="wrap reveal">
+    <div class="eyebrow">Results</div>
+    <h2>What our clients say</h2>
+    <div class="placeholder-box">
+      <strong>PLACEHOLDER — not live copy.</strong>
+      <p>Add a real quote and a real result from a client who has agreed to be named (name, business, city). Do not publish until this is filled in or the section is removed.</p>
+    </div>
   </div>
 </section>
 
@@ -257,45 +342,18 @@
   </div>
 </section>
 
-<section class="section industry" id="industries">
-  <div class="wrap">
+<section class="section faq" id="faq">
+  <div class="wrap faq-layout">
     <div class="section-head reveal">
-      <div class="eyebrow">Built for real operations</div>
-      <h2>One Platform. Different Industries.</h2>
-      <p>Choose the customer journey that fits your business. Each implementation is configured, tested, and reviewed with your team.</p>
+      <div class="eyebrow">Questions</div>
+      <h2>Straight answers.</h2>
     </div>
-    <div class="industry-grid">
-      <article class="reveal-item"><span>01 / HOME SERVICES</span><h3>HVAC &amp; Plumbing</h3><p>Capture after-hours inquiries, qualify service requests, and route urgent issues to a human.</p></article>
-      <article class="reveal-item"><span>02 / PROPERTY</span><h3>Property Management</h3><p>Organize tenant requests, coordinate maintenance updates, and keep a clear escalation path.</p></article>
-      <article class="reveal-item"><span>03 / PROFESSIONAL</span><h3>Service Businesses</h3><p>Answer common questions, book consultations, and follow up on prospective customers.</p></article>
-      <article class="reveal-item"><span>04 / LOCAL BUSINESS</span><h3>Multi-location Teams</h3><p>Standardize intake and scheduling while preserving location-specific rules.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="section estimate" id="estimate">
-  <div class="wrap estimate-layout reveal">
-    <div>
-      <div class="eyebrow">Explore your investment</div>
-      <h2>Build Your Starting Estimate</h2>
-      <p>Adjust the package and optional add-ons. This is a planning estimate—not a checkout, contract, or final quote.</p>
-      <div class="est-note">Actual costs depend on call volume, integrations, implementation complexity, and third-party usage.</div>
-    </div>
-    <div class="est-panel">
-      <label for="estPlan">Monthly package</label>
-      <select id="estPlan">
-        <option value="497">Starter — $497/mo</option>
-        <option value="997">Growth — $997/mo</option>
-      </select>
-      <label class="est-check"><input type="checkbox" id="estSms" /> SMS follow-up module (+$99/mo)</label>
-      <label class="est-check"><input type="checkbox" id="estReports" /> Advanced reporting (+$149/mo)</label>
-      <div class="est-result">
-        <div><span>Estimated monthly</span><strong id="estMonthly">$497</strong></div>
-        <div><span>Estimated one-time setup</span><strong id="estSetup">$750</strong></div>
-        <div><span>Estimated first month + setup</span><strong id="estFirst">$1,247</strong></div>
-      </div>
-      <a class="btn" href="#contact" id="estCta">Discuss This Package →</a>
-      <p class="fineprint">Usage fees, taxes, and any custom integration costs are additional.</p>
+    <div class="faq-list">
+      <details><summary>What happens when the AI can't handle a call?</summary><p>It hands off to a person. Urgent issues and anything outside its instructions are routed to your team using escalation rules we set up with you.</p></details>
+      <details><summary>Will customers know they're talking to AI?</summary><p>Yes. The chat always shows a disclosure, and AI-enabled calls or messages are disclosed where the law requires it.</p></details>
+      <details><summary>Does it work with my calendar?</summary><p>Tellen books onto the calendar your team already uses, if it's a supported tool. We confirm your setup during the consultation.</p></details>
+      <details><summary>What isn't included in the monthly price?</summary><p>Telephony minutes, AI usage, SMS, third-party software, taxes and overages are extra unless a signed proposal says otherwise.</p></details>
+      <details><summary>Who is behind Tellen?</summary><p>Tellen Automation is veteran-founded and based in Southern California. You work directly with the person who builds your system.</p></details>
     </div>
   </div>
 </section>
@@ -303,9 +361,9 @@
 <section class="contact" id="contact">
   <div class="wrap contact-grid reveal">
     <div>
-      <div class="eyebrow">Let's build something great</div>
-      <h2>Ready to Automate Your Business?</h2>
-      <p>Tell us what slows your team down. We'll help identify where automation might make a difference.</p>
+      <div class="eyebrow">Book a demo</div>
+      <h2>Stop losing jobs to voicemail.</h2>
+      <p>Tell us how your business takes calls today. We'll show you where Tellen fits — and where it doesn't. Prefer the phone? Call <a href="tel:+12137727402">+1 (213) 772-7402</a>.</p>
       <p class="fineprint" id="formNote">Submissions are validated by the server and routed directly to our team by email — see the footer AI disclosure for details.</p>
     </div>
     <form class="form" id="leadForm" novalidate>
@@ -351,12 +409,13 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot-inner">
-      <a class="brand" href="#home">
+      <a class="brand" href="#top">
         <img src="/assets/logo-mark-v2.png" alt="Tellen Automation logo" width="48" height="37" decoding="async" loading="lazy" />
         <span class="brand-text">TELLEN<small>AUTOMATION</small></span>
       </a>
       <nav aria-label="Footer">
         <a href="#services">Services</a>
+        <a href="#faq">FAQ</a>
         <a href="#pricing">Pricing</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
