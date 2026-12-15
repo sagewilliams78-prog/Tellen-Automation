@@ -641,3 +641,12 @@ body { overflow-x: initial; }
 .tc-trust li::before { content: ""; width: 14px; height: 1px; background: #2f86ff; }
 @media (max-width: 440px) { .tc-logo { display: none; } }
 @media (max-width: 760px) and (max-height: 760px) { .tc-trust { display: none; } }
+/* One button blue site-wide (matches --action in styles.css) */
+:root { --tc-blue: #1668e3; --tc-blue-glow: rgba(22, 104, 227, 0.28); }
+.tc-btn-primary { background: #1668e3; }
+.tc-btn-primary:hover { background: #1d73f5; }
+.tc-nav-links button, .tc-nav-link { min-height: 44px; display: inline-flex; align-items: center; }
+.tc-wordmark { min-height: 44px; }
+@media (max-width: 760px) {
+  .tc-nav-links .tc-btn, .tc-wordmark { min-height: 44px; }
+}

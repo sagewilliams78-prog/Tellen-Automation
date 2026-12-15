@@ -1,5 +1,6 @@
 const express = require("express");
 const helmet = require("helmet");
+const compression = require("compression");
 const path = require("path");
 const config = require("./config");
 const { log } = require("./lib/logger");
@@ -9,6 +10,10 @@ const consultationRoute = require("./routes/consultation");
 const app = express();
 app.disable("x-powered-by");
 app.set("trust proxy", 1); // so req.ip is correct behind a reverse proxy/load balancer
+
+// gzip text responses (HTML/CSS/JS/JSON). The 3D engine alone drops from
+// ~690KB to ~170KB on the wire, which matters most for phones.
+app.use(compression());
 
 // --- Security headers. CSP is scoped to what this single-origin site
 // actually needs: inline <script type="application/ld+json"> plus the

@@ -107,6 +107,15 @@
   }
 
   launcher.addEventListener("click", openPanel);
+  // Escape closes the panel and returns focus to the launcher, so keyboard
+  // users are never stuck inside the chat.
+  panel.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !panel.hidden) {
+      e.preventDefault();
+      closePanel();
+      launcher.focus();
+    }
+  });
   closeBtn.addEventListener("click", closePanel);
 
   resetBtn.addEventListener("click", function () {

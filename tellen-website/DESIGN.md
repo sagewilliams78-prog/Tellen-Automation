@@ -15,7 +15,8 @@ Dark-only site (`color-scheme: dark`), pure black background on every section; c
 | `--navy` | `#07182a` | Section backgrounds |
 | `--card` | `#081b30` | Cards, panels |
 | `--line` | `#204b71` | Borders, dividers |
-| `--blue` | `#087ff2` | Primary buttons, Tellen chat bubbles, accents |
+| `--blue` | `#087ff2` | Accents, borders, icons (not behind white text) |
+| `--action` | `#1668e3` | The one fill for anything with white text: buttons, chat bubbles, tags (5.1:1) |
 | `--cyan` | `#43b9ff` | Links, icons, highlights |
 | `--white` | `#f4f8ff` | Headings, body on dark |
 | `--muted` | `#b5c5d7` | Secondary text |

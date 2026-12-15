@@ -13,6 +13,7 @@
   --card: #081b30;
   --line: #204b71;
   --blue: #087ff2;
+  --action: #1668e3; /* the one fill colour for anything with white text on it (5.1:1) */
   --cyan: #43b9ff;
   --white: #f4f8ff;
   --muted: #b5c5d7;
@@ -95,7 +96,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .nav-phone .ico { font-size: 13px; }
 .btn {
   border: 1px solid #208bf1;
-  background: linear-gradient(130deg, #1688ed, #0377f4);
+  background: var(--action);
   color: #fff;
   border-radius: 11px;
   padding: 12px 22px;
@@ -220,7 +221,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .trylive-cta {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   font-family: var(--font-mono); font-size: 13px; font-weight: 600; color: #fff;
-  background: linear-gradient(130deg, #1688ed, #0377f4); border: 1px solid #208bf1;
+  background: var(--action); border: 1px solid #208bf1;
   border-radius: 10px; padding: 11px 18px; width: 100%; cursor: pointer;
   transition: transform .2s, box-shadow .2s;
 }
@@ -292,7 +293,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   box-shadow: 0 12px 30px #0005;
 }
 .price.popular { border-color: #139dff; box-shadow: 0 0 0 1px #139dff66, 0 0 34px #0077ff28; }
-.ribbon { position: absolute; right: 20px; top: -14px; background: #1589f8; border-radius: 30px; padding: 5px 15px; font-size: 11px; font-weight: 800; }
+.ribbon { position: absolute; right: 20px; top: -14px; background: var(--action); border-radius: 30px; padding: 5px 15px; font-size: 11px; font-weight: 800; }
 .plan-label { color: #51c4ff; font-size: 10px; letter-spacing: .19em; font-weight: 800; margin-bottom: 13px; }
 .price h3 { margin: 0; font-size: 21px; }
 .price .desc { font-size: 12px; min-height: 38px; }
@@ -454,7 +455,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .chat-launcher {
   position: fixed; right: 20px; bottom: 20px; z-index: 40;
   display: flex; align-items: center; gap: 10px;
-  background: linear-gradient(130deg, #1688ed, #0377f4);
+  background: var(--action);
   color: #fff; border: 1px solid #208bf1; border-radius: 999px;
   padding: 14px 20px; font-size: 14px; font-weight: 750;
   box-shadow: 0 10px 30px #0077ff40;
@@ -496,7 +497,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .chat-body { flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
 .chat-msg { max-width: 86%; font-size: 13px; line-height: 1.5; padding: 10px 13px; border-radius: 13px; white-space: pre-wrap; word-wrap: break-word; }
 .chat-msg.bot { align-self: flex-start; background: #0e2439; border: 1px solid #1f4c6f; border-bottom-left-radius: 4px; }
-.chat-msg.user { align-self: flex-end; background: linear-gradient(130deg, #1688ed, #0377f4); color: #fff; border-bottom-right-radius: 4px; }
+.chat-msg.user { align-self: flex-end; background: var(--action); color: #fff; border-bottom-right-radius: 4px; }
 .chat-msg.error { align-self: center; background: #2a1420; border: 1px solid #7a3a4c; color: #ffb4c2; font-size: 12px; }
 .chat-msg.error .retry-btn {
   display: inline-block; margin-top: 8px; background: #3a1c28; border: 1px solid #a24f63; color: #fff;
@@ -513,7 +514,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   border: 1px solid #285374; border-radius: 10px; padding: 10px 12px; font-size: 13px; line-height: 1.4;
 }
 .chat-send {
-  background: linear-gradient(130deg, #1688ed, #0377f4); border: 1px solid #208bf1; color: #fff;
+  background: var(--action); border: 1px solid #208bf1; color: #fff;
   border-radius: 10px; width: 42px; height: 42px; flex-shrink: 0; display: grid; place-items: center; font-size: 16px;
 }
 .chat-send:disabled { opacity: .5; cursor: not-allowed; }
@@ -727,7 +728,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .demo-transcript figcaption { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #55c6ff; margin-bottom: 4px; }
 .demo-transcript .msg { margin: 0; padding: 11px 14px; border-radius: 14px; font-size: 15px; max-width: 85%; line-height: 1.45; }
 .demo-transcript .them { align-self: flex-end; background: #13314f; color: var(--white); border-bottom-right-radius: 4px; }
-.demo-transcript .tellen { align-self: flex-start; background: var(--blue); color: #fff; border-bottom-left-radius: 4px; }
+.demo-transcript .tellen { align-self: flex-start; background: var(--action); color: #fff; border-bottom-left-radius: 4px; }
 
 .estimate-merged { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--line); }
 .est-title { font-size: clamp(24px, 2.6vw, 32px); margin: 10px 0 12px; }
@@ -842,3 +843,16 @@ body { font-feature-settings: "ss01", "cv11"; }
 .industry-grid article span { text-transform: uppercase; }
 .form-status:empty { display: none; }
 #formNote a { color: var(--cyan); text-decoration: underline; }
+
+/* =========================================================
+   Review fixes (Dec 2026)
+   ========================================================= */
+.btn, .chat-launcher, .chat-send { border-color: var(--action); }
+.btn:hover, .chat-launcher:hover { background: #1d73f5; }
+/* Comfortable reading width: ~70 characters */
+.section-head p, .fineprint, .faq-list details p, .demo-layout p, .estimate-layout p, .about-grid p, .contact-grid p { max-width: 68ch; }
+/* Tap targets at least 44px */
+.foot nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.faq-list summary { min-height: 44px; }
+#formNote a { display: inline-block; padding: 10px 0; }
+.est-check { min-height: 44px; display: flex; align-items: center; } #formNote a { padding: 12px 0; }
