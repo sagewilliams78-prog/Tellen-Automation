@@ -602,3 +602,16 @@ body { overflow-x: initial; }
 /* Black background (Dec 2026): hero tokens flipped to dark above. */
 .tc-skip { background: var(--blue, #087ff2); }
 .tc-dialog { background: #050b14; color: var(--tc-charcoal); }
+
+/* ---------- Sharper pass (Dec 2026) ---------- */
+:root { --tc-radius: 8px; }
+.tc-btn { border-radius: 8px; letter-spacing: .01em; }
+.tc-btn-primary { box-shadow: none; }
+.tc-btn-primary:hover { box-shadow: 0 0 0 1px #6fa8ff; }
+.tc-btn-ghost { border-color: #2c4a6b; }
+.tc-hero-copy h1 { letter-spacing: -0.035em; line-height: .98; }
+.tc-hero-copy p { color: #c9d6e6; }
+.tc-eyebrow { color: #7fb6ff; }
+.tc-dot { box-shadow: none; }
+.tc-hotspot, .tc-hotspot-legend button, .tc-stage-label, .tc-service-tile { border-radius: 6px !important; }
+.tc-nav { border-bottom-color: #13263b; }

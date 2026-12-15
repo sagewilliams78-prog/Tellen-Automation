@@ -360,6 +360,16 @@ export function create(canvas, { reducedQuality = false } = {}) {
     const h = canvas.clientHeight || 1;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
+    // On wide screens, slide the rendered scene right so the orb sits
+    // beside the headline instead of behind it. setViewOffset is part of
+    // the projection matrix, so hotspot projection stays aligned.
+    if (w >= 1000) {
+      camera.zoom = 0.8;
+      camera.setViewOffset(w, h, -Math.round(w * 0.15), 0, w, h);
+    } else {
+      camera.zoom = 1;
+      camera.clearViewOffset();
+    }
     camera.updateProjectionMatrix();
   }
 

@@ -786,3 +786,33 @@ body { background: #000; }
 .disclosure p, .disclosure li { color: #9eb2c7; }
 .section + .section, .section + .disclosure, .disclosure + .section { border-top: 1px solid #0f2236; }
 @media (max-width: 680px) { .step { border-color: var(--line); } }
+
+/* =========================================================
+   Sharper pass (Dec 2026): tighter radii, crisp 1px borders,
+   no soft card glows, higher-contrast text, tighter headings.
+   ========================================================= */
+:root { --muted: #c3d2e3; --line: #1d3a5a; }
+.section h2 { font-size: clamp(30px, 3.4vw, 48px); letter-spacing: -.04em; line-height: 1.05; }
+.section p { color: var(--muted); }
+.eyebrow { color: #7fb6ff; }
+.btn, .btn.secondary { border-radius: 8px; box-shadow: none; }
+.btn:hover { transform: none; box-shadow: 0 0 0 1px #6fa8ff; }
+.price, .industry-grid article, .problem-grid article, .est-panel, .demo-transcript, .form,
+.about-visual, .tc-static-services .tc-service-tile {
+  border-radius: 8px; box-shadow: none; border-color: var(--line);
+}
+.price, .industry-grid article, .problem-grid article, .est-panel, .demo-transcript { background: #060f1b; }
+.price.popular { border-color: #2f86ff; box-shadow: none; }
+.ribbon { border-radius: 4px; }
+.problem-grid article { border-left: 2px solid var(--blue); }
+.demo-transcript .msg { border-radius: 8px; }
+.demo-transcript .them { border-bottom-right-radius: 2px; }
+.demo-transcript .tellen { border-bottom-left-radius: 2px; }
+.industry-grid p, .problem-grid p, .step p, .price li, .est-note { color: #b9c9db; }
+.industry-grid p, .step p { font-size: 14px; }
+.step .number { border-radius: 6px; }
+.placeholder-box { border-radius: 6px; }
+.est-note { border-left-width: 2px; background: #060f1b; }
+.chat-launcher { border-radius: 10px; }
+input, select, textarea { border-radius: 6px !important; }
+.section + .section, .section + .disclosure, .disclosure + .section { border-top-color: #0d1d2e; }
