@@ -615,3 +615,9 @@ body { overflow-x: initial; }
 .tc-dot { box-shadow: none; }
 .tc-hotspot, .tc-hotspot-legend button, .tc-stage-label, .tc-service-tile { border-radius: 6px !important; }
 .tc-nav { border-bottom-color: #13263b; }
+
+/* Sharper pass 2: solid nav, no frosted blur */
+.tc-nav { background: rgba(0,0,0,.94); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.tc-btn-ghost, .tc-hotspot, .tc-hotspot-legend button, .tc-stage-label { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: #000; }
+.tc-btn-ghost { border-color: #2f86ff; }
+.tc-hotspot, .tc-hotspot-legend button { border: 1px solid #1d3a5a; }

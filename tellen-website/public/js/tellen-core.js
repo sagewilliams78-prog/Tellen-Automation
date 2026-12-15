@@ -152,7 +152,7 @@ export function create(canvas, { reducedQuality = false } = {}) {
   renderer.shadowMap.enabled = false; // using fake contact shadow instead (perf)
 
   const lowDetail = isMobile() || reducedQuality;
-  const pixelRatioCap = isMobile() ? 1.5 : reducedQuality ? 1.25 : 2;
+  const pixelRatioCap = isMobile() ? 2 : reducedQuality ? 1.5 : 2;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, pixelRatioCap));
 
   const scene = new THREE.Scene();
@@ -366,6 +366,11 @@ export function create(canvas, { reducedQuality = false } = {}) {
     if (w >= 1000) {
       camera.zoom = 0.8;
       camera.setViewOffset(w, h, -Math.round(w * 0.15), 0, w, h);
+    } else if (h > w) {
+      // Portrait phones/tablets: shrink the scene a little and push it
+      // down so the orb sits under the headline and buttons, not behind them.
+      camera.zoom = 0.78;
+      camera.setViewOffset(w, h, 0, -Math.round(h * 0.24), w, h);
     } else {
       camera.zoom = 1;
       camera.clearViewOffset();
