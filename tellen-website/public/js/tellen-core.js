@@ -364,13 +364,18 @@ export function create(canvas, { reducedQuality = false } = {}) {
     // beside the headline instead of behind it. setViewOffset is part of
     // the projection matrix, so hotspot projection stays aligned.
     if (w >= 1000) {
-      camera.zoom = 0.8;
-      camera.setViewOffset(w, h, -Math.round(w * 0.15), 0, w, h);
+      // Narrower laptops need a smaller scene pushed further right to stay
+      // clear of the headline column (~660px from the left edge).
+      const shift = w < 1200 ? 0.25 : w < 1400 ? 0.2 : 0.15;
+      camera.zoom = w < 1200 ? 0.6 : w < 1400 ? 0.7 : 0.8;
+      camera.setViewOffset(w, h, -Math.round(w * shift), Math.round(h * 0.04), w, h);
     } else if (h > w) {
       // Portrait phones/tablets: shrink the scene a little and push it
       // down so the orb sits under the headline and buttons, not behind them.
-      camera.zoom = 0.78;
-      camera.setViewOffset(w, h, 0, -Math.round(h * 0.24), w, h);
+      // Shorter phones need the scene pushed further down.
+      const short = h < 760;
+      camera.zoom = short ? 0.66 : 0.78;
+      camera.setViewOffset(w, h, 0, -Math.round(h * (short ? 0.34 : 0.24)), w, h);
     } else {
       camera.zoom = 1;
       camera.clearViewOffset();
