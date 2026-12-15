@@ -200,7 +200,7 @@
           btn.disabled = false;
           if (result.ok && result.body && result.body.success) {
             form.reset();
-            setStatus("Request received — confirmation id " + result.body.id + ". We'll follow up by email shortly.", "success");
+            setStatus("Thank you. We received your request and will follow up by email.", "success");
           } else {
             var msg = (result.body && result.body.error) || "We couldn't submit that just now. Please try again in a moment.";
             setStatus(msg, "error");

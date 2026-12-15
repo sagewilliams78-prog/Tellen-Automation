@@ -838,3 +838,7 @@ body { font-feature-settings: "ss01", "cv11"; }
 .price ul li::marker, .price li svg { color: var(--cyan); }
 .section-head p, .demo-layout > div > p:not(.fineprint) { font-size: 17px; }
 .fineprint { color: #8fa3ba; }
+.plan-label, .ribbon { text-transform: uppercase; letter-spacing: .14em; }
+.industry-grid article span { text-transform: uppercase; }
+.form-status:empty { display: none; }
+#formNote a { color: var(--cyan); text-decoration: underline; }

@@ -115,7 +115,7 @@
     getSessionId();
     body.innerHTML = "";
     addMessage("bot", WELCOME);
-    statusEl.textContent = "Online — demo";
+    statusEl.textContent = "Demo assistant";
   });
 
   function autoGrow() {
@@ -155,7 +155,7 @@
         removeTyping();
         sending = false;
         sendBtn.disabled = false;
-        statusEl.textContent = "Online — demo";
+        statusEl.textContent = "Demo assistant";
         if (result.ok && result.data && typeof result.data.reply === "string") {
           addMessage("bot", result.data.reply);
           var h = loadHistory();

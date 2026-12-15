@@ -374,8 +374,8 @@ export function create(canvas, { reducedQuality = false } = {}) {
       // down so the orb sits under the headline and buttons, not behind them.
       // Shorter phones need the scene pushed further down.
       const short = h < 760;
-      camera.zoom = short ? 0.66 : 0.78;
-      camera.setViewOffset(w, h, 0, -Math.round(h * (short ? 0.34 : 0.24)), w, h);
+      camera.zoom = short ? 0.62 : 0.72;
+      camera.setViewOffset(w, h, 0, -Math.round(h * (short ? 0.38 : 0.3)), w, h);
     } else {
       camera.zoom = 1;
       camera.clearViewOffset();

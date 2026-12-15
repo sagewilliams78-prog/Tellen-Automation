@@ -41,3 +41,9 @@ price cards, step grid, industry cards, FAQ `<details>`, chat transcript bubbles
 - No invented testimonials, logos, stats or results. Use a marked placeholder until real ones exist.
 - Prices shown are proposed launch rates with the fine print kept next to them.
 - AI disclosure stays visible on the page and in the chat.
+
+## Voice and copy
+- Sentence case for headings and buttons. Uppercase only for small mono labels (eyebrows, plan labels).
+- Buttons say what happens ("Request a demo", "Choose Growth"); no arrows or exclamation marks.
+- No developer-facing text on the page (server, validation, IDs). Status messages are short and plain.
+- Claims stay factual: "Recommended", not "Most popular", until there are customers to back it.
