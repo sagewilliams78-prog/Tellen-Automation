@@ -8,7 +8,7 @@
    ========================================================= */
 
 :root {
-  --bg: #030914;
+  --bg: #000000;
   --navy: #07182a;
   --card: #081b30;
   --line: #204b71;
@@ -768,3 +768,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (max-width: 760px) {
   .about-grid, .disclosure-grid, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
 }
+
+/* =========================================================
+   Black background (Dec 2026) — sections sit on pure black so
+   the blue accents, cards and orb read brighter. Cards keep
+   their navy fill for contrast.
+   ========================================================= */
+body { background: #000; }
+.problem, .industry, .demo, .pricing, .proof, .about, .faq, .contact, .estimate, .foot { background: #000; }
+.steps { background: #000; color: var(--white); }
+.steps .eyebrow { color: #55c6ff; }
+.steps h2, .steps h3 { color: var(--white); }
+.steps p { color: var(--muted); }
+.step { border-color: var(--line); }
+.step .number { background: #0b2a48; color: var(--cyan); border: 1px solid var(--line); }
+.disclosure { background: #000; color: var(--white); border-color: var(--line); }
+.disclosure p, .disclosure li { color: #9eb2c7; }
+.section + .section, .section + .disclosure, .disclosure + .section { border-top: 1px solid #0f2236; }
+@media (max-width: 680px) { .step { border-color: var(--line); } }

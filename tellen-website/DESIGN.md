@@ -6,12 +6,12 @@ Keep new work inside these choices.
 ## Direction
 Dark, technical, trustworthy. Navy/black base, electric-blue light, metallic silver T mark,
 3D glowing faceted orb in the hero (keep it; no pulsing "heartbeat" effects — rejected).
-Dark-only site (`color-scheme: dark`); one light band per page at most (How it works, disclosures).
+Dark-only site (`color-scheme: dark`), pure black background on every section; cards keep the navy fill so they stand off the black. The 3D scene uses a dark studio environment (dark walls, a few bright strips) so the ring reads as polished steel and the blue core leads.
 
 ## Color
 | Token | Value | Use |
 |---|---|---|
-| `--bg` | `#030914` | Page background |
+| `--bg` | `#000000` | Page background — pure black everywhere, hero included |
 | `--navy` | `#07182a` | Section backgrounds |
 | `--card` | `#081b30` | Cards, panels |
 | `--line` | `#204b71` | Borders, dividers |

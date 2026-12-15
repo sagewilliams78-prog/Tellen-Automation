@@ -107,7 +107,7 @@ function buildStudioEnvironment(renderer) {
   pmrem.compileEquirectangularShader();
 
   const envScene = new THREE.Scene();
-  envScene.background = new THREE.Color(0xf5f6f8);
+  envScene.background = new THREE.Color(0x05070b);
 
   const panelMat = (color, intensity) =>
     new THREE.MeshBasicMaterial({ color, toneMapped: false });
@@ -122,12 +122,16 @@ function buildStudioEnvironment(renderer) {
   // Soft bright panels on most sides, one faint blue-tinted panel to
   // give the metal a hint of the core's own color without relying on
   // a literal dark background anywhere.
-  addPanel(8, 8, 0, 0, -6, 0, 0xffffff, 1);
-  addPanel(8, 8, 6, 0, 0, -Math.PI / 2, 0xeef1f5, 1);
-  addPanel(8, 8, -6, 0, 0, Math.PI / 2, 0xeef1f5, 1);
-  addPanel(8, 8, 0, 6, 0, 0, 0xffffff, 1);
-  addPanel(8, 8, 0, -6, 0, 0, 0xdfe6f5, 1);
-  addPanel(6, 6, 0, 0, 6, Math.PI, 0xcfe0ff, 1);
+  // Dark studio (black-page version): mostly dark walls with a few
+  // bright strips, so the silver reads as polished steel with crisp
+  // highlights instead of a flat white band, and the blue core leads.
+  addPanel(8, 1.4, 0, 2.2, -6, 0, 0xffffff, 1);
+  addPanel(8, 8, 6, 0, 0, -Math.PI / 2, 0x2a3140, 1);
+  addPanel(8, 8, -6, 0, 0, Math.PI / 2, 0x2a3140, 1);
+  addPanel(1.6, 8, -5.9, 0, 1.5, Math.PI / 2, 0xdfe8ff, 1);
+  addPanel(8, 8, 0, 6, 0, 0, 0x8e98a8, 1);
+  addPanel(8, 8, 0, -6, 0, 0, 0x0b1626, 1);
+  addPanel(6, 6, 0, 0, 6, Math.PI, 0x1d4fd8, 1);
 
   const rt = pmrem.fromScene(envScene, 0.04);
   pmrem.dispose();
@@ -141,7 +145,7 @@ export function create(canvas, { reducedQuality = false } = {}) {
     alpha: false,
     powerPreference: "high-performance",
   });
-  renderer.setClearColor(0xfbfbfc, 1);
+  renderer.setClearColor(0x000000, 1);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
@@ -152,7 +156,7 @@ export function create(canvas, { reducedQuality = false } = {}) {
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, pixelRatioCap));
 
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0xfbfbfc);
+  scene.background = new THREE.Color(0x000000);
   // The PMREM studio bake is one extra render pass; skip it on phones /
   // explicit reduced-quality and lean on the direct lights instead —
   // keeps the metal readable without the extra cost.
@@ -219,8 +223,8 @@ export function create(canvas, { reducedQuality = false } = {}) {
   const coreGeo = new THREE.IcosahedronGeometry(0.62, lowDetail ? 1 : 2);
   const coreMat = new THREE.MeshPhysicalMaterial({
     color: 0x1d3fc9,
-    emissive: 0x3f6bff,
-    emissiveIntensity: 1.75,
+    emissive: 0x2a62ff,
+    emissiveIntensity: 1.45,
     roughness: 0.22,
     metalness: 0.05,
     clearcoat: 0.6,
@@ -383,7 +387,7 @@ export function create(canvas, { reducedQuality = false } = {}) {
 
     const glowScale = 2.2 + state.separation * 0.9;
     glow.scale.set(glowScale, glowScale, 1);
-    coreMat.emissiveIntensity = 1.55 + state.separation * 0.8;
+    coreMat.emissiveIntensity = 1.3 + state.separation * 0.7;
 
     // Connecting lines: triangle between the three separated segments,
     // with a travelling pulse implied by a gentle opacity breathe.

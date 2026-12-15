@@ -7,13 +7,13 @@
    ========================================================= */
 
 :root {
-  --tc-white: #fbfbfc;
-  --tc-grey: #eef0f2;
-  --tc-grey-2: #e2e5e9;
-  --tc-charcoal: #1b1d22;
-  --tc-charcoal-soft: #4a4e57;
+  --tc-white: #000000;
+  --tc-grey: #000000;
+  --tc-grey-2: #0b1320;
+  --tc-charcoal: #f4f8ff;
+  --tc-charcoal-soft: #b5c5d7;
   --tc-silver: #c9ced6;
-  --tc-silver-dark: #8a909b;
+  --tc-silver-dark: #8fa3ba;
   --tc-blue: #2f6bff;
   --tc-blue-soft: #6f93ff;
   --tc-blue-glow: rgba(47, 107, 255, 0.28);
@@ -55,10 +55,10 @@
   top: 0;
   z-index: 40;
   height: var(--tc-nav-h);
-  background: rgba(251, 251, 252, 0.82);
+  background: rgba(0, 0, 0, 0.82);
   backdrop-filter: blur(14px) saturate(1.1);
   -webkit-backdrop-filter: blur(14px) saturate(1.1);
-  border-bottom: 1px solid rgba(27, 29, 34, 0.08);
+  border-bottom: 1px solid rgba(120, 180, 255, 0.08);
 }
 .tc-nav-inner {
   width: min(1240px, calc(100% - 48px));
@@ -132,8 +132,8 @@
 }
 .tc-btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 26px var(--tc-blue-glow); }
 .tc-btn-ghost {
-  background: rgba(255,255,255,0.5);
-  border: 1px solid rgba(27,29,34,0.14);
+  background: rgba(10, 20, 34, 0.5);
+  border: 1px solid rgba(120, 180, 255, 0.14);
   color: var(--tc-charcoal);
 }
 .tc-btn-ghost:hover { border-color: var(--tc-charcoal-soft); background: #fff; }
@@ -197,7 +197,7 @@
   position: absolute;
   left: 0; right: 0; bottom: 0;
   height: 40%;
-  background: linear-gradient(180deg, transparent, rgba(27,29,34,0.05));
+  background: linear-gradient(180deg, transparent, rgba(120, 180, 255, 0.05));
   z-index: 0;
   pointer-events: none;
 }
@@ -260,10 +260,10 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--tc-charcoal);
-  background: rgba(255,255,255,0.72);
+  background: rgba(10, 20, 34, 0.72);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(27,29,34,0.08);
+  border: 1px solid rgba(120, 180, 255, 0.08);
   border-radius: 999px;
   padding: 8px 14px;
   opacity: 0;
@@ -286,14 +286,14 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255,255,255,0.9);
-  border: 1px solid rgba(27,29,34,0.1);
+  background: rgba(10, 20, 34, 0.9);
+  border: 1px solid rgba(120, 180, 255, 0.1);
   border-radius: 999px;
   padding: 9px 16px 9px 12px;
   font-size: 13px;
   font-weight: 600;
   color: var(--tc-charcoal);
-  box-shadow: 0 10px 26px rgba(27,29,34,0.12);
+  box-shadow: 0 10px 26px rgba(120, 180, 255, 0.12);
   cursor: pointer;
   opacity: 0;
   pointer-events: none;
@@ -305,7 +305,7 @@
   box-shadow: 0 0 0 5px var(--tc-blue-glow);
 }
 .tc-hotspot.tc-active-stage { opacity: 1; pointer-events: auto; }
-.tc-hotspot:hover, .tc-hotspot:focus-visible { box-shadow: 0 14px 32px rgba(27,29,34,0.18); transform: translate(-50%, -52%); }
+.tc-hotspot:hover, .tc-hotspot:focus-visible { box-shadow: 0 14px 32px rgba(120, 180, 255, 0.18); transform: translate(-50%, -52%); }
 
 /* Always-reachable keyboard list, visually a quiet legend near the core.
    Mirrors the floating hotspots so Tab order works with no pointer and
@@ -324,8 +324,8 @@
 .tc-hotspot-legend.tc-visible { pointer-events: auto; }
 .tc-hotspot-legend button {
   pointer-events: auto;
-  background: rgba(255,255,255,0.85);
-  border: 1px solid rgba(27,29,34,0.1);
+  background: rgba(10, 20, 34, 0.85);
+  border: 1px solid rgba(120, 180, 255, 0.1);
   border-radius: 10px;
   padding: 10px 14px;
   font-size: 13px;
@@ -366,7 +366,7 @@
 }
 .tc-progress-rail .tick {
   width: 7px; height: 7px; border-radius: 50%;
-  background: rgba(27,29,34,0.18);
+  background: rgba(120, 180, 255, 0.18);
   transition: background .3s, transform .3s;
 }
 .tc-progress-rail .tick.tc-on { background: var(--tc-blue); transform: scale(1.3); }
@@ -395,8 +395,8 @@
   margin: 0 auto 72px;
 }
 .tc-static-services .tc-service-tile {
-  background: rgba(255,255,255,0.75);
-  border: 1px solid rgba(27,29,34,0.08);
+  background: rgba(10, 20, 34, 0.75);
+  border: 1px solid rgba(120, 180, 255, 0.08);
   border-radius: var(--tc-radius);
   padding: 26px;
   text-align: left;
@@ -425,7 +425,7 @@
   padding: 0;
   width: min(560px, calc(100vw - 32px));
   max-height: min(680px, calc(100vh - 64px));
-  box-shadow: 0 30px 70px rgba(27,29,34,0.28);
+  box-shadow: 0 30px 70px rgba(120, 180, 255, 0.28);
   color: var(--tc-charcoal);
 }
 .tc-dialog::backdrop { background: rgba(20,22,26,0.45); backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px); }
@@ -449,9 +449,9 @@
   gap: 6px;
   font-size: 11.5px;
   font-weight: 600;
-  color: #9a6b00;
-  background: #fff3da;
-  border: 1px solid #f0d9ab;
+  color: #ffd27a;
+  background: #2a1d05;
+  border: 1px solid #6b4a10;
   border-radius: 999px;
   padding: 4px 10px;
   margin: 10px 0 16px;
@@ -471,16 +471,16 @@
 
 .tc-sample-convo { background: var(--tc-grey); border-radius: 14px; padding: 14px 16px; margin: 14px 0; display: flex; flex-direction: column; gap: 10px; }
 .tc-sample-convo .bubble { max-width: 85%; padding: 9px 13px; border-radius: 12px; font-size: 13.5px; line-height: 1.4; }
-.tc-sample-convo .bubble.caller { background: #fff; align-self: flex-start; border: 1px solid rgba(27,29,34,0.08); }
+.tc-sample-convo .bubble.caller { background: #fff; align-self: flex-start; border: 1px solid rgba(120, 180, 255, 0.08); }
 .tc-sample-convo .bubble.ai { background: var(--tc-blue); color: #fff; align-self: flex-end; }
 
 .tc-slot-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0; }
-.tc-slot-grid button { background: var(--tc-grey); border: 1px solid rgba(27,29,34,0.08); border-radius: 10px; padding: 10px 6px; font-size: 13px; cursor: pointer; }
+.tc-slot-grid button { background: var(--tc-grey); border: 1px solid rgba(120, 180, 255, 0.08); border-radius: 10px; padding: 10px 6px; font-size: 13px; cursor: pointer; }
 .tc-slot-grid button[aria-pressed="true"] { background: var(--tc-blue); color: #fff; border-color: var(--tc-blue); }
 
 .tc-lead-steps { display: flex; flex-direction: column; gap: 0; margin: 16px 0; }
 .tc-lead-steps .step { display: flex; gap: 12px; padding: 10px 0; }
-.tc-lead-steps .step .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--tc-grey); border: 1px solid rgba(27,29,34,0.12); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; }
+.tc-lead-steps .step .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--tc-grey); border: 1px solid rgba(120, 180, 255, 0.12); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; }
 .tc-lead-steps .step.done .dot { background: var(--tc-blue); color: #fff; border-color: var(--tc-blue); }
 .tc-lead-steps .step strong { display: block; font-size: 14px; }
 .tc-lead-steps .step span { font-size: 13px; color: var(--tc-charcoal-soft); }
@@ -598,3 +598,7 @@
    of re-triggering the same auto-pairing with a different axis. */
 html { overflow-x: hidden; }
 body { overflow-x: initial; }
+
+/* Black background (Dec 2026): hero tokens flipped to dark above. */
+.tc-skip { background: var(--blue, #087ff2); }
+.tc-dialog { background: #050b14; color: var(--tc-charcoal); }
