@@ -25,6 +25,9 @@ const config = {
   n8nChatWebhookUrl: process.env.N8N_CHAT_WEBHOOK_URL || "",
   n8nChatApiKey: process.env.N8N_CHAT_API_KEY || "",
   n8nClientId: process.env.N8N_CLIENT_ID || "tellen-automation",
+  // Client row used only by the public /demo page (a fictional HVAC company).
+  // Fixed server-side so a visitor can never point the demo at a real client.
+  n8nDemoClientId: process.env.N8N_DEMO_CLIENT_ID || "demo-inland-comfort-hvac",
   n8nTimeoutMs: Number(process.env.N8N_TIMEOUT_MS) || 15000,
 
   // --- lead / consultation destination (NOT yet provided — mock mode logs/stores locally) ---

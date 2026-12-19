@@ -35,7 +35,7 @@ const { log, hash } = require("./logger");
  * Never fabricates a reply: any shape we don't recognize is treated as an
  * upstream error, not papered over with a generic response.
  */
-async function callN8nChat(message, sessionId) {
+async function callN8nChat(message, sessionId, clientId = config.n8nClientId) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), config.n8nTimeoutMs);
 
@@ -47,7 +47,7 @@ async function callN8nChat(message, sessionId) {
         action: "sendMessage",
         chatInput: message,
         sessionId,
-        metadata: { client_id: config.n8nClientId, api_key: config.n8nChatApiKey },
+        metadata: { client_id: clientId, api_key: config.n8nChatApiKey },
       }),
       signal: controller.signal,
     });
